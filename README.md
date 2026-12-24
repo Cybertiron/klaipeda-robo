@@ -1,5 +1,7 @@
 # Klaipeda Robo
 
+[![Buy Me A Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=cybertiron&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/cybertiron)
+
 **KU Robotics Club** (Klaipėdos universiteto robotikos klubas) šriftas. Rašai paprastą tekstą, o šriftas pats pakeičia pirmąją **O** kiekviename žodyje mūsų robotuko akimi: raudonu žiedu su antenomis.
 
 ![Klaipeda Robo](specimen.png)
